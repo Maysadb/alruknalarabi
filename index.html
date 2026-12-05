@@ -1,709 +1,1037 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300&display=swap');
-</style>
-        <!-- Bootstrap CSS -->
-        <link rel="stylesheet" href="bootstrap.rtl.min.css">
-        <!-- Owl Carousel CSS -->
-        <link rel="stylesheet" href="owl.carousel.min.css">
-        <link rel="stylesheet" owl.theme.default.min.css">
-        <!-- Meanmenu CSS -->
-        <link rel="stylesheet" href="meanmenu.css">
-        <!-- Icofonts CSS -->
-        <link rel="stylesheet" href="icofont.min.css">
-        <!-- Slick Slider CSS -->
-        <link rel="stylesheet" href="slick.min.css">
-        <link rel="stylesheet" href="slick-theme.min.css">
-        <!-- Magnific Popup CSS -->
-        <link rel="stylesheet" href="magnific-popup.min.css">
-        <!-- Wow CSS -->
-        <link rel="stylesheet" href="animate.css">
-        <!-- Odometer CSS -->
-        <link rel="stylesheet" href="odometer.min.css">
-        <!-- Style CSS -->
-        <link rel="stylesheet" href="style.css">
-        <!-- Responsive CSS -->
-        <link rel="stylesheet" href="responsive.css">
-          <link rel="stylesheet" href="responsive.scss">
-        <!-- RTL CSS -->
-        <link rel="stylesheet" href="rtl.css">
-        
-        <link rel="stylesheet" href="style.scss">
-
-        <title>الركن العربي </title>
-
-        <img rel="icon" type="image/png" href="logo.png">
-    </head>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مركز الركن العربي للحجامة | أول مركز مرخص من المركز الوطني للطب البديل والتكميلي</title>
     
-    <body>
+    <!-- Google Fonts: Readex Pro & Cairo for Crisp Arabic Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Readex Pro', 'Cairo', 'sans-serif'],
+                        heading: ['Cairo', 'Readex Pro', 'sans-serif'],
+                    },
+                    colors: {
+                        emerald: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                            950: '#022c22',
+                        },
+                        gold: {
+                            50: '#fefce8',
+                            100: '#fef9c3',
+                            400: '#facc15',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                            700: '#a16207',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-emerald-700 selection:text-white overflow-x-hidden">
 
-        <!-- Preloader -->
-        <div class="loader">
-            <div class="d-table">
-                <div class="d-table-cell">
-                    <div class="spinner">
-                        <div class="double-bounce1"></div>
-                        <div class="double-bounce2"></div>
-                    </div>
+    <!-- ==================== 1. TOP CONTACT & SOCIAL BAR ==================== -->
+    <div class="bg-emerald-950 text-emerald-100 text-xs sm:text-sm py-2.5 border-b border-emerald-900/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-2">
+            <!-- Contact Info -->
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-4 sm:gap-6">
+                <a href="tel:0542018444" class="flex items-center gap-1.5 hover:text-gold-400 transition-colors" dir="ltr">
+                    <span class="font-semibold tracking-wide">0542018444</span>
+                    <span class="text-emerald-300 text-xs" dir="rtl">تواصل معنا:</span>
+                    <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                    </svg>
+                </a>
+                <span class="hidden md:inline text-emerald-800">|</span>
+                <div class="flex items-center gap-1.5 text-emerald-200/90 text-center sm:text-right">
+                    <svg class="w-4 h-4 text-gold-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    </svg>
+                    <span>المملكة العربية السعودية - الرياض، الطريق الدائري الغربي الفرعي، العريجاء الغربية</span>
                 </div>
             </div>
-        </div>
-        <!-- End Preloader -->
-        
-        <!-- Header Top -->
-        <div class="header-top">
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-sm-9 col-lg-9">
-                        <div class="header-top-item">
-                            <div class="header-top-left">
-                                <ul>
-                                    <li>
-                                        <a href="tel:تواصل معنا">
-                                            <i class="icofont-ui-call"></i>
-                                            تواصل معنا : 0542018444
-                                        </a>
-                                    </li>
-                                    
-                                    <li>
-                                        <i class="icofont-location-pin"></i>
-                                    المملكة العربية السعودية  _ الرياض  الطريق الدائري الغربي 
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-3 col-lg-3">
-                        <div class="header-top-item">
-                            <div class="header-top-right">
-                                <ul>
-                                    <li>
-                                        <a href="https://www.facebook.com/Alrukn_alarabi-105242331966366">
-                                            <i class="icofont-facebook"></i>
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a href="https://twitter.com/alrukn_alarabi">
-                                            <i class="icofont-twitter"></i>
-                                        </a>
-                                    </li>
-                                     <li>
-                                        <a href="https://www.instagram.com/alrukn_alarabi/">
-                                            <i class="icofont-instagram"></i>
-                                        </a>
-                                    </li>
-                                   
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- End Header Top -->
-        
-        <!-- Start Navbar Area -->
-        <div class="navbar-area sticky-top">
-            <!-- Menu For Mobile Device -->
-            <div class="mobile-nav">
-                <a href="index.html" class="logo">
-                    <img src="lk.png" alt="Logo">
+
+            <!-- Social Links -->
+            <div class="flex items-center gap-3">
+                <a href="https://www.facebook.com/Alrukn_alarabi-105242331966366" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك" class="w-7 h-7 rounded-full bg-emerald-900/80 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition-all">
+                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                </a>
+                <a href="https://twitter.com/alrukn_alarabi" target="_blank" rel="noopener noreferrer" aria-label="تويتر" class="w-7 h-7 rounded-full bg-emerald-900/80 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition-all">
+                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/alrukn_alarabi/" target="_blank" rel="noopener noreferrer" aria-label="انستغرام" class="w-7 h-7 rounded-full bg-emerald-900/80 hover:bg-gold-500 hover:text-emerald-950 flex items-center justify-center transition-all">
+                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M16 3H8C5.2 3 3 5.2 3 8v8c0 2.8 2.2 5 5 5h8c2.8 0 5-2.2 5-5V8c0-2.8-2.2-5-5-5zm3 13c0 1.7-1.3 3-3 3H8c-1.7 0-3-1.3-3-3V8c0-1.7 1.3-3 3-3h8c1.7 0 3 1.3 3 3v8zm-7-7c-2.2 0-4 1.8-4 4s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4zm0 6.5c-1.4 0-2.5-1.1-2.5-2.5s1.1-2.5 2.5-2.5 2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5zm4.8-7.3c-.6 0-1 .4-1 1s.4 1 1 1 1-.4 1-1-.4-1-1-1z"/></svg>
                 </a>
             </div>
+        </div>
+    </div>
 
-            <!-- Menu For Desktop Device -->
-            <div class="main-nav">
-                <div class="container">
-                    <nav class="navbar navbar-expand-md navbar-light">
-                        <a class="navbar-brand" href="index.html">
-                            <img src="lk.png" alt="Logo">
+    <!-- ==================== 2. STICKY GLASSMORPHISM NAVBAR ==================== -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo & Name -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-800 to-emerald-950 flex items-center justify-center shadow-md group-hover:shadow-emerald-900/20 transition-all border border-gold-500/30">
+                        <!-- Custom Medical Cupping Crescent & Leaf Emblem -->
+                        <svg class="w-7 h-7 text-gold-400" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 4C9.37258 4 4 9.37258 4 16C4 22.6274 9.37258 28 16 28C19.5 28 22.6 26.5 24.8 24.1C20.5 25.2 15.6 23.4 13.2 19.3C10.8 15.2 11.7 10 15.2 6.8C16.3 5.8 17.6 5.1 19 4.6C18 4.2 17 4 16 4Z" fill="currentColor"/>
+                            <path d="M21 10C21 10 26 11 26 16C26 20 22.5 21 22.5 21C22.5 21 20 17.5 20.5 14C20.8 12 21 10 21 10Z" fill="#34d399"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-heading font-extrabold text-lg sm:text-xl text-emerald-950 leading-tight">الركن العربي</span>
+                        <span class="block text-xs font-medium text-emerald-700">للحجامة والطب البديل</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+                    <a href="#home" class="text-emerald-800 hover:text-emerald-600 transition-colors">الرئيسية</a>
+                    <a href="#about" class="hover:text-emerald-700 transition-colors">عن المركز</a>
+                    <a href="#vision" class="hover:text-emerald-700 transition-colors">الرؤية والرسالة</a>
+                    <a href="#services" class="hover:text-emerald-700 transition-colors">خدماتنا</a>
+                    <a href="#blog" class="hover:text-emerald-700 transition-colors">المدونة</a>
+                    <a href="#contact" class="hover:text-emerald-700 transition-colors">تواصل معنا</a>
+                </nav>
+
+                <!-- Primary CTA & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openBookingModal()" class="bg-gradient-to-l from-emerald-800 to-emerald-700 hover:from-emerald-900 hover:to-emerald-800 text-white font-heading font-bold text-sm px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition-all flex items-center gap-2 cursor-pointer">
+                        <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                        </svg>
+                        <span>احجز موعدك الآن</span>
+                    </button>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn" aria-label="القائمة" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-emerald-900 bg-emerald-50">الرئيسية</a>
+            <a href="#about" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">عن المركز</a>
+            <a href="#vision" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">الرؤية والرسالة</a>
+            <a href="#services" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">خدماتنا</a>
+            <a href="#blog" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">المدونة</a>
+            <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">تواصل معنا</a>
+        </div>
+    </header>
+
+    <!-- ==================== 3. MODERN HERO SECTION ==================== -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-bl from-emerald-950 via-emerald-900 to-slate-900 text-white pt-14 pb-24 lg:pt-20 lg:pb-32">
+        <!-- Decorative Background Pattern -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="islamic-geo" width="60" height="60" patternUnits="userSpaceOnUse">
+                        <circle cx="30" cy="30" r="22" fill="none" stroke="#facc15" stroke-width="0.8"/>
+                        <path d="M30 0 L60 30 L30 60 L0 30 Z" fill="none" stroke="#34d399" stroke-width="0.6"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#islamic-geo)"/>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Text Column -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-right">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-800/70 border border-gold-500/40 text-gold-300 text-xs sm:text-sm font-semibold shadow-sm">
+                        <svg class="w-4 h-4 text-gold-400 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                        <span>أول مركز مرخص من المركز الوطني للطب البديل والتكميلي</span>
+                    </div>
+
+                    <h1 class="font-heading font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-snug text-white">
+                        مركز <span class="text-gold-400">الركن العربي</span> للحجامة الطبية
+                    </h1>
+
+                    <p class="text-emerald-100/90 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        خبرة طبية، وكفاءة علمية وعملية بممارسة الحجامة؛ إيماناً بفوائدها العلاجية، وسعياً إلى تقديم كل ما يمكنهُ أن يُديم عليكم - بإذن الله - نعمة «الصحة والعافية». الأفضل على مستوى الشرق الأوسط بممارسة الحجامة الطبية بأنواعها للرجال والنساء، على أيدي خبراء معتمدين مطبقين أعلى معايير الجودة والسلامة.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <button onclick="openBookingModal()" class="w-full sm:w-auto bg-gold-500 hover:bg-gold-400 text-emerald-950 font-heading font-bold text-base px-8 py-4 rounded-2xl shadow-lg shadow-gold-500/20 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <span>احجز موعدك الآن</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                        </button>
+                        <a href="#services" class="w-full sm:w-auto bg-white/10 hover:bg-white/15 border border-white/20 text-white font-heading font-semibold text-base px-8 py-4 rounded-2xl backdrop-blur-sm transition-all text-center">
+                            استكشف خدماتنا
                         </a>
-                        <div class="collapse navbar-collapse mean-menu" id="navbarSupportedContent">
-                            <ul class="navbar-nav">
-                                <li class="nav-item">
-                                    <a href="#" class="nav-link dropdown-toggle active">الرئيسية</a>
-                                 
-                                </li>
-                                <li class="nav-item">
-                                    <a href="#3" class="nav-link">عن الركن العربي</a>
-                                </li>
-                                
-                                <li class="nav-item">
-                                    <a href="#4" class="nav-link dropdown-toggle">الخدمات</a>
-                                   
-                                </li>
-                               
-                                <li class="nav-item">
-                                    <a href="#5" class="nav-link dropdown-toggle">المدونة</a>
-                                   
-                                </li>
-                                
-                                
-                                 
-                            </ul>
-                            
-                        </div>
-                    </nav>
-                </div>
-            </div>
-        </div>
-        <!-- End Navbar Area -->
+                    </div>
 
-        <!-- Home Slider -->
-        <div class="home-slider owl-theme owl-carousel">
-            <div class="slider-item slider-item-img">
-                <div class="d-table">
-                    <div class="d-table-cell">
-                        <div class="container">
-                            <div class="slider-text">
-                                <div class="slider-shape">
-                                    <img src="sss.jpg" alt="Shape">
-                                </div>
-                                <h1>مركز الركن العربي للحجامة </h1>
-                                <p>خبرة طبية، وكفاءة علمية وعملية بممارسة الحجامة؛ إيماناً بفوائدها العلاجية ، وسعياً إلى تقديم كل مايمكنهُ أن يُديم عليكم - بإذن الله - نعمة " الصحة والعافية ".</p>
-                                <div class="common-btn">
-                                    <a href="appointment.html">حجز موعد</a>
-                                  
-                                </div>
+                    <!-- Trust Badges -->
+                    <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs sm:text-sm text-emerald-200">
+                        <div class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+                            <span>أقسام مستقلة للرجال والنساء</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+                            <span>أدوات معقمة ذات استخدام واحد</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+                            <span>إشراف طبي متخصص</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual Card Column (Pure SVG & CSS Illustration - Zero Broken Images) -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-gradient-to-b from-emerald-800/60 to-emerald-950/90 border border-emerald-700/60 rounded-3xl p-7 sm:p-8 shadow-2xl backdrop-blur-md">
+                        <div class="flex items-center justify-between border-b border-emerald-700/50 pb-5 mb-6">
+                            <div>
+                                <span class="text-xs text-gold-400 font-semibold block">اعتماد رسمي</span>
+                                <h2 class="font-heading font-bold text-lg text-white">معايير طبية عالمية</h2>
+                            </div>
+                            <div class="w-12 h-12 rounded-2xl bg-gold-500/20 border border-gold-400/40 flex items-center justify-center text-gold-400">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                                </svg>
                             </div>
                         </div>
-                    </div>
-                </div>
-            </div>
-            <div class="slider-item slider-item-img">
-                <div class="d-table">
-                    <div class="d-table-cell">
-                        <div class="container">
-                            <div class="slider-text">
-                                <div class="slider-shape-two">
-                                    <img src="sss.jpg" alt="Shape">
-                                </div>
-                                <h1>أول مركز مرخص من المركز الوطني للطب البديل والتكميلي</h1>
-                                <p>الأفضل على مستوى الشرق الاوسط ،بممارسة الحجامة الطبية بأنواعها للرجال والنساء،على أيدي خبراء معتمدين مطبقين أعلى معايير الجودة والسلامة .</p>
-                                <div class="common-btn">
-                                    <a href="appointment.html">حجز موعد</a>
-                                 
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-          
-        </div>
-        <!-- End Home Slider -->
 
-        <!-- Counter -->
-        <div class="counter-area">
-            <div class="container">
-                <div class="row counter-bg">
-                    <div class="col-sm-6 col-md-3 col-lg-3">
-                        <div class="counter-item">
-                            <i class="icofont-patient-bed"></i>
-                            <h3>
-                                <span class="odometer" data-count="111">00</span>
-                            </h3>
-                            <p>زائر يوميا</p>
+                        <!-- Medical Cupping Custom Vector Artwork -->
+                        <div class="my-4 flex justify-center">
+                            <svg class="w-56 h-44" viewBox="0 0 240 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="120" cy="90" r="78" fill="#064e3b" stroke="#10b981" stroke-width="1.5" stroke-dasharray="4 4"/>
+                                <circle cx="120" cy="90" r="58" fill="#047857" fill-opacity="0.35"/>
+                                <!-- Cupping Glass Dome -->
+                                <path d="M85 115 C85 68, 155 68, 155 115 Z" fill="url(#cupGrad)" stroke="#facc15" stroke-width="2.5"/>
+                                <rect x="108" y="54" width="24" height="12" rx="4" fill="#facc15"/>
+                                <path d="M95 105 C105 95, 135 95, 145 105" stroke="#34d399" stroke-width="2.5" stroke-linecap="round"/>
+                                <!-- Wellness Sparkles -->
+                                <circle cx="68" cy="65" r="3" fill="#facc15"/>
+                                <circle cx="174" cy="70" r="4" fill="#34d399"/>
+                                <circle cx="165" cy="128" r="2.5" fill="#facc15"/>
+                                <defs>
+                                    <linearGradient id="cupGrad" x1="120" y1="68" x2="120" y2="115" gradientUnits="userSpaceOnUse">
+                                        <stop stop-color="#34d399" stop-opacity="0.45"/>
+                                        <stop offset="1" stop-color="#065f46" stop-opacity="0.85"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
                         </div>
-                    </div>
-                    <div class="col-sm-6 col-md-3 col-lg-3">
-                        <div class="counter-item">
-                            <i class="icofont-people"></i>
-                            <h3>
-                                <span class="odometer" data-count="10001">00</span>
-                                <span class="target">+</span>
-                            </h3>
-                            <p>مريض</p>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-md-3 col-lg-3">
-                        <div class="counter-item">
-                            <i class="icofont-doctor-alt"></i>
-                            <h3>
-                                <span class="odometer" data-count="6">00</span>
-                            </h3>
-                            <p>طبيب و ممرض</p>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-md-3 col-lg-3">
-                        <div class="counter-item">
-                            <i class="icofont-badge"></i>
-                            <h3>
-                                <span class="odometer" data-count="11">00</span>
-                            </h3>
-                            <p>عدد سنوات الخبرة</p>
+
+                        <div class="space-y-3 bg-emerald-950/70 rounded-2xl p-4 border border-emerald-800/60">
+                            <div class="flex items-center justify-between text-sm">
+                                <span class="text-emerald-200">ساعات العمل:</span>
+                                <span class="font-semibold text-white">يومياً 9:00 ص - 10:00 م</span>
+                            </div>
+                            <div class="flex items-center justify-between text-sm">
+                                <span class="text-emerald-200">الموقع:</span>
+                                <span class="font-semibold text-gold-300">الرياض - الدائري الغربي</span>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-        <!-- End Counter -->
+    </section>
 
-        <!-- About -->
-        <div class="about-area pt-100 pb-70" >
-            <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-lg-6">
-                        <div class="about-item">
-                            <div class="about-left">
-                                <img src="h.jpg" alt="About">
+    <!-- ==================== 4. ANIMATED STATISTICS BAR ==================== -->
+    <section class="relative z-20 -mt-12 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl shadow-xl border border-slate-100 p-6 sm:p-8 grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+            <!-- Stat 1 -->
+            <div class="text-center p-3 rounded-2xl bg-slate-50/70 hover:bg-emerald-50/60 transition-colors">
+                <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>
+                    </svg>
+                </div>
+                <div class="font-heading font-extrabold text-3xl sm:text-4xl text-emerald-950">
+                    <span class="counter" data-target="111">0</span>
+                </div>
+                <p class="text-sm font-medium text-slate-600 mt-1">زائر يومياً</p>
+            </div>
+
+            <!-- Stat 2 -->
+            <div class="text-center p-3 rounded-2xl bg-slate-50/70 hover:bg-emerald-50/60 transition-colors">
+                <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-gold-100 text-gold-700 flex items-center justify-center">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                    </svg>
+                </div>
+                <div class="font-heading font-extrabold text-3xl sm:text-4xl text-emerald-950" dir="ltr">
+                    +<span class="counter" data-target="10001">0</span>
+                </div>
+                <p class="text-sm font-medium text-slate-600 mt-1">مريض ومستفيد</p>
+            </div>
+
+            <!-- Stat 3 -->
+            <div class="text-center p-3 rounded-2xl bg-slate-50/70 hover:bg-emerald-50/60 transition-colors">
+                <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                    </svg>
+                </div>
+                <div class="font-heading font-extrabold text-3xl sm:text-4xl text-emerald-950">
+                    <span class="counter" data-target="6">0</span>
+                </div>
+                <p class="text-sm font-medium text-slate-600 mt-1">أطباء وممرضين معتمدين</p>
+            </div>
+
+            <!-- Stat 4 -->
+            <div class="text-center p-3 rounded-2xl bg-slate-50/70 hover:bg-emerald-50/60 transition-colors">
+                <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-gold-100 text-gold-700 flex items-center justify-center">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+                    </svg>
+                </div>
+                <div class="font-heading font-extrabold text-3xl sm:text-4xl text-emerald-950">
+                    <span class="counter" data-target="11">0</span>
+                </div>
+                <p class="text-sm font-medium text-slate-600 mt-1">سنة من الخبرة الطبية</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. ABOUT US SECTION ==================== -->
+    <section id="about" class="py-20 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Architectural Medical Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-3xl bg-gradient-to-br from-emerald-900 to-emerald-950 p-8 text-white shadow-xl overflow-hidden">
+                        <div class="absolute -bottom-10 -left-10 w-44 h-44 rounded-full bg-gold-500/15 blur-2xl"></div>
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-gold-500/20 text-gold-300 text-xs font-semibold mb-4">
+                            الريادة والاعتماد
+                        </span>
+                        <h3 class="font-heading font-bold text-2xl leading-snug mb-4">
+                            بيئة طبية آمنة ومجهزة بأحدث تقنيات التعقيم
+                        </h3>
+                        <p class="text-emerald-100/85 text-sm leading-relaxed mb-6">
+                            نلتزم في مركز الركن العربي بتطبيق البروتوكولات الصحية المعتمدة من وزارة الصحة والمركز الوطني للطب البديل والتكميلي لضمان سلامة وراحة مراجعينا.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 pt-2">
+                            <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+                                <span class="block font-heading font-bold text-gold-400 text-lg">100%</span>
+                                <span class="text-xs text-emerald-100">أدوات معقمة لمرة واحدة</span>
+                            </div>
+                            <div class="bg-white/10 rounded-2xl p-4 border border-white/10">
+                                <span class="block font-heading font-bold text-gold-400 text-lg">كادر طبي</span>
+                                <span class="text-xs text-emerald-100">أطباء وممارسون مرخصون</span>
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6">
-                        <div class="about-item about-right">
-                            <img src="img/home-one/5.png" alt="About">
-                            <h2>عن الركن العربي للحجامة </h2>
-                            <p>أول مركز مرخص من المركز الوطني للطب البديل والتكميلي ، والأفضل على مستوى الشرق الاوسط ،بممارسة الحجامة الطبية بأنواعها للرجال والنساء،على أيدي خبراء معتمدين مطبقين أعلى معايير الجودة والسلامة </p>
-                          <p>
-خبرة طبية، وكفاءة علمية وعملية بممارسة الحجامة؛ إيماناً بفوائدها العلاجية ، وسعياً إلى تقديم كل مايمكنهُ أن يُديم عليكم - بإذن الله - نعمة " الصحة والعافية ".
+                </div>
 
-                          </p>
-                            <a href="#4">تعرف على خدماتنا </a>
+                <!-- About Narrative -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-emerald-800 font-bold text-sm">
+                        <span class="w-8 h-0.5 bg-gold-500"></span>
+                        <span>من نحن</span>
+                    </div>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900 leading-tight">
+                        عن الركن العربي للحجامة
+                    </h2>
+                    <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+                        أول مركز مرخص من <strong>المركز الوطني للطب البديل والتكميلي</strong>، والأفضل على مستوى الشرق الأوسط بممارسة الحجامة الطبية بأنواعها للرجال والنساء، على أيدي خبراء معتمدين مطبقين أعلى معايير الجودة والسلامة.
+                    </p>
+                    <p class="text-slate-600 text-base leading-relaxed">
+                        نجمع بين الخبرة الطبية والكفاءة العلمية والعملية بممارسة الحجامة؛ إيماناً بفوائدها العلاجية والوقائية، وسعياً إلى تقديم كل ما يمكنه أن يُديم عليكم - بإذن الله - نعمة الصحة والعافية في أجواء من الخصوصية التامة.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <span class="text-sm font-semibold text-slate-700">فحص العلامات الحيوية قبل الجلسة</span>
                         </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <span class="text-sm font-semibold text-slate-700">أقسام خاصة ومستقلة للرجال والنساء</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <span class="text-sm font-semibold text-slate-700">ممارسون وممارسات بشهادات معتمدة</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-6 h-6 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                            </div>
+                            <span class="text-sm font-semibold text-slate-700">متابعة وتوجيهات طبية لما بعد الحجامة</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-3">
+                        <a href="#services" class="inline-flex items-center gap-2 bg-emerald-800 hover:bg-emerald-900 text-white font-heading font-bold text-sm px-6 py-3.5 rounded-xl transition-all shadow-sm">
+                            <span>تعرف على خدماتنا</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                        </a>
                     </div>
                 </div>
             </div>
         </div>
-        <!-- End About -->
+    </section>
 
-        <!-- Services -->
-        <section class="services-area pb-70" id="3">
-            <div class="container">
-                &nbsp;&nbsp;&nbsp;
-                <div class="row">
-                     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                   &nbsp;&nbsp;&nbsp; <div class="col-sm-6 col-lg-3 wow fadeInUp" data-wow-delay=".3s">
-                        <div class="service-item">
-                            <div class="service-front">
-                                <i class=""></i>
-                                <h3>رؤيتنا </h3>
-                                <p>الريادة في الطب البديل والتكميلي بممارسة الحجامة ، بأعلى معايير السلامة، وبأفضل جودة على مستوى الشرق الأوسط</p>
-                           <br>   </div>
-                            <div class="service-end">
-                                <i class=""></i>
-                                <h3></h3>
-                                <p>الريادة في الطب البديل والتكميلي بممارسة الحجامة ، بأعلى معايير السلامة، وبأفضل جودة على مستوى الشرق الأوسط</p>
-                                <br>  <br> <br>  <br> <br>  <br>
-                            </div> <br>  <br>
-                        </div>
-                   <br>  <br><br>  <br> </div>
-                    <div class="col-sm-6 col-lg-3 wow fadeInUp" data-wow-delay=".5s">
-                        <div class="service-item">
-                            <div class="service-front">
-                                <i class=""></i>
-                                <h3>رسالتنا </h3>
-                                <p>التوعية بمفهوم الحجامة طبياً ،والتداوي بها كونها موروثًا دينياً وصّى بها نبينا محمد - صلى الله عليه وسلم - للوقاية ولمعالجة العديد من الأمراض بجودة كبيرة وتطور مستمر.</p>
-                             <br></div>
-                             <div class="service-end">
-                                <i class="icofont-doctor"></i>
-                                <h3></h3>
-                                <p>التوعية بمفهوم الحجامة طبياً ،والتداوي بها كونها موروثًا دينياً وصّى بها نبينا محمد - صلى الله عليه وسلم - للوقاية ولمعالجة العديد من الأمراض بجودة كبيرة وتطور مستمر.</p>
-                             <br>  <br> <br>  <br>
-                            <br> <br> <br> <br> </div> <br>  
-                        </div><br> <br> <br> 
-                    </div><br> <br> 
-                    <div class="col-sm-6 col-lg-3 wow fadeInUp" data-wow-delay=".7s">
-                        <div class="service-item">
-                            <div class="service-front">
-                                <i class=""></i>
-                                <h3>أهدافنا </h3>
-                                <p>
-أن تكون لنا الريادة بممارسة الحجامة بأفضل خدمة طبية عالية الجودة ، وأن نتطور ونرتقي في تقديم خدماتنا لمرضانا ، لنكون من الأوائل على مستوى الشرق الأوسط في هذا المجال.</p>
-                            </div>
-                            <div class="service-end">
-                                <i class="icofont-patient-file"></i>
-                               
-                                <p>
-أن تكون لنا الريادة بممارسة الحجامة بأفضل خدمة طبية عالية الجودة ، وأن نتطور ونرتقي في تقديم خدماتنا لمرضانا ، لنكون من الأوائل على مستوى الشرق الأوسط في هذا المجال.
-<br> <br> 
-</p>
-<br> <br> <br>               
-                            </div>
-                       <br> <br>  </div>
+    <!-- ==================== 6. VISION, MISSION & GOALS ==================== -->
+    <section id="vision" class="py-20 bg-emerald-950 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-gold-400 font-bold text-sm tracking-wide">قيمنا ومبادئنا</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl mt-2">الرؤية والرسالة والأهداف</h2>
+                <p class="text-emerald-200/80 text-sm sm:text-base mt-3">
+                    ننطلق من رؤية طبية واضحة ترتكز على الأصالة العلمية والالتزام بأعلى معايير الجودة لخدمة مجتمعنا.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Vision Card -->
+                <div class="bg-emerald-900/50 border border-emerald-800/80 hover:border-gold-500/50 rounded-3xl p-8 transition-all hover:-translate-y-1">
+                    <div class="w-14 h-14 rounded-2xl bg-gold-500/15 border border-gold-400/30 text-gold-400 flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                        </svg>
                     </div>
-                   
-                   
-                    
-              
+                    <h3 class="font-heading font-bold text-2xl text-white mb-3">رؤيتنا</h3>
+                    <p class="text-emerald-100/85 text-sm sm:text-base leading-relaxed">
+                        الريادة في الطب البديل والتكميلي بممارسة الحجامة، بأعلى معايير السلامة، وبأفضل جودة على مستوى الشرق الأوسط.
+                    </p>
+                </div>
+
+                <!-- Mission Card -->
+                <div class="bg-emerald-900/50 border border-emerald-800/80 hover:border-gold-500/50 rounded-3xl p-8 transition-all hover:-translate-y-1">
+                    <div class="w-14 h-14 rounded-2xl bg-gold-500/15 border border-gold-400/30 text-gold-400 flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-2xl text-white mb-3">رسالتنا</h3>
+                    <p class="text-emerald-100/85 text-sm sm:text-base leading-relaxed">
+                        التوعية بمفهوم الحجامة طبياً، والتداوي بها كونها موروثاً دينياً وصّى بها نبينا محمد - صلى الله عليه وسلم - للوقاية ولمعالجة العديد من الأمراض بجودة كبيرة وتطور مستمر.
+                    </p>
+                </div>
+
+                <!-- Goals Card -->
+                <div class="bg-emerald-900/50 border border-emerald-800/80 hover:border-gold-500/50 rounded-3xl p-8 transition-all hover:-translate-y-1">
+                    <div class="w-14 h-14 rounded-2xl bg-gold-500/15 border border-gold-400/30 text-gold-400 flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-2xl text-white mb-3">أهدافنا</h3>
+                    <p class="text-emerald-100/85 text-sm sm:text-base leading-relaxed">
+                        أن تكون لنا الريادة بممارسة الحجامة بأفضل خدمة طبية عالية الجودة، وأن نتطور ونرتقي في تقديم خدماتنا لمرضانا، لنكون من الأوائل على مستوى الشرق الأوسط في هذا المجال.
+                    </p>
                 </div>
             </div>
-        </section>
-        <!-- End Services -->
+        </div>
+    </section>
 
-        <!-- Expertise -->
-        <section class="expertise-area pb-70" id="4">
-            <div class="container">
-                <div class="section-title">
-                    <h2>خدماتنا</h2>
-                    <p>
+    <!-- ==================== 7. SERVICES SECTION ==================== -->
+    <section id="services" class="py-20 lg:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-emerald-700 font-bold text-sm">رعاية علاجية متكاملة</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900 mt-2">خدماتنا الطبية</h2>
+                <p class="text-slate-600 text-base mt-3 leading-relaxed">
+                    يقدم مركز الركن العربي أفضل خدمات الحجامة الطبية بأنواعها للرجال والنساء على أيدي خبراء معتمدين وممارسين بارعين في مجالهم.
+                </p>
+            </div>
 
-يقدم مركز الركن العربي الأفضل على مستوى الشرق الأوسط أفضل خدمات الحجامة الطبية بأنواعها للرجال والنساء على أيدي خبراء معتمدين وممارسين بارعين في مجالهم .
-
-</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1: Dry Cupping -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl border border-slate-100 transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="w-16 h-16 rounded-2xl bg-emerald-50 group-hover:bg-emerald-800 text-emerald-800 group-hover:text-gold-400 flex items-center justify-center transition-colors mb-6">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-heading font-bold text-2xl text-slate-900 mb-3">الحجامة الجافة</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                            لا يشترط فيها التشريط لخروج الدم، ويستخدم فيها كأس طبي مخصص يوضع على مكان معين في الجسم ويُفرّغ الهواء بجهاز شفط طبي دقيق لتنشيط الدورة الدموية وتخفيف الشد العضلي.
+                        </p>
+                    </div>
+                    <button onclick="openBookingModal('الحجامة الجافة')" class="w-full py-3 px-4 rounded-xl bg-slate-100 hover:bg-emerald-800 text-slate-800 hover:text-white font-heading font-bold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                        <span>احجز جلسة حجامة جافة</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                    </button>
                 </div>
-                <div class="row align-items-center">
-                    <div class="col-lg-6">
-                        <div class="expertise-item">
-                            <div class="row">
-                               
-                                <div class="col-sm-6 col-lg-6 wow fadeInUp" data-wow-delay=".5s">
-                                    <a href="blog-details.html">
-                                        <div class="expertise-inner">
-                                            <i class="icofont-stretcher"></i>
-                                            <h3>الحجامة الجافة </h3>
-                                            <p>
-                                                
-هذه الطريقة لا يشترط فيها التشريط لخروج الدم الفاسد، ويستخدم فيها فقط كأس زجاجي يوضع على مكان معين في الجسم، ويفرغ الهواء بجهاز شفط مخصص .
 
-
-                                                
-                                                
-                                                
-<br>                     </p>
-                                        </div>
-                                    </a>
-                                </div>
-                                <div class="col-sm-6 col-lg-6 wow fadeInUp" data-wow-delay=".3s">
-                                    <a href="blog-details.html">
-                                        <div class="expertise-inner">
-                                            <i class="icofont-network"></i>
-                                            <h3>الحجامة الرطبة </h3>
-                                            <p>
-                                                
-                                                
-
-هذا النوع يقوم فيه المعالج بتشريط الجسم من أجل سحب الدم من المناطق التي يوجد بها كاسات الشفط، مما يجعل تدفق الدم أقوى ويحفز الجسم لإنتاج المزيد من كريات الدم الحمراء.
-
-
-                                                
-                                                
-                                                
-                                            </p>
-                                        </div>
-                                    </a>
-                                </div>
-                                
-                              
-                            </div>
+                <!-- Service 2: Wet Cupping -->
+                <div class="bg-white rounded-3xl p-8 shadow-md hover:shadow-xl border-2 border-emerald-700/20 transition-all flex flex-col justify-between group relative">
+                    <span class="absolute top-6 left-6 bg-gold-100 text-gold-700 text-xs font-bold px-3 py-1 rounded-full">الأكثر طلباً</span>
+                    <div>
+                        <div class="w-16 h-16 rounded-2xl bg-emerald-800 text-gold-400 flex items-center justify-center mb-6 shadow-md">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
                         </div>
+                        <h3 class="font-heading font-bold text-2xl text-slate-900 mb-3">الحجامة الرطبة</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                            يقوم فيها المعالج المختص بتشريط سطحي معقم ودقيق لسحب الشوائب والدم الركد من المناطق المستهدفة، مما يجعل تدفق الدم أقوى ويحفز الجسم لإنتاج المزيد من كريات الدم الحمراء وتجديد النشاط.
+                        </p>
                     </div>
-                      <div class="col-lg-6">
-                        <div class="expertise-item">
-                            <div class="row">
-                               
-                               
-     <div class="col-sm-6 col-lg-6 wow fadeInUp" data-wow-delay=".3s">
-                                    <a href="blog-details.html">
-                                        <div class="expertise-inner">
-                                            <i class="icofont-network"></i>
-                                            <h3>الحجامة المتزحلقة </h3>
-                                            <p>يجمع هذا النوع ما بين الحجامة الرطبة والجافة، حيث تدهن مواضع الحجامة بالزيت مثل؛ زيت الزيتون أو زيت النعناع، ثم يحرك كوب الحجامة لتجميع الدم الفاسد تحت الجلد.</p>
-                                        
-                                        </div>
-                                    </a>
-                                </div>
-                                
-                          
-                            </div>
+                    <button onclick="openBookingModal('الحجامة الرطبة')" class="w-full py-3 px-4 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-heading font-bold text-sm transition-colors flex items-center justify-center gap-2 shadow-sm cursor-pointer">
+                        <span>احجز جلسة حجامة رطبة</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                    </button>
+                </div>
+
+                <!-- Service 3: Gliding Cupping -->
+                <div class="bg-white rounded-3xl p-8 shadow-sm hover:shadow-xl border border-slate-100 transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="w-16 h-16 rounded-2xl bg-emerald-50 group-hover:bg-emerald-800 text-emerald-800 group-hover:text-gold-400 flex items-center justify-center transition-colors mb-6">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14 10l-2 1m0 0l-2-1m2 1v2.5M20 7l-2 1m2-1l-2-1m2 1v2.5M14 4l-2-1-2 1M4 7l2-1M4 7l2 1M4 7v2.5M12 21l-2-1m2 1l2-1m-2 1v-2.5M6 18l-2-1v-2.5M18 18l2-1v-2.5"/>
+                            </svg>
                         </div>
+                        <h3 class="font-heading font-bold text-2xl text-slate-900 mb-3">الحجامة المتزحلقة</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+                            يجمع هذا النوع بين فوائد الحجامة الرطبة والجافة، حيث تُدهن مواضع الحجامة بزيوت طبيعية نقية مثل زيت الزيتون أو زيت النعناع، ثم يُحرّك كوب الحجامة بانسيابية لتنشيط الأنسجة وتجميع الشوائب تحت الجلد.
+                        </p>
                     </div>
+                    <button onclick="openBookingModal('الحجامة المتزحلقة')" class="w-full py-3 px-4 rounded-xl bg-slate-100 hover:bg-emerald-800 text-slate-800 hover:text-white font-heading font-bold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer">
+                        <span>احجز جلسة حجامة متزحلقة</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                    </button>
                 </div>
             </div>
-        </section>
-       
+        </div>
+    </section>
 
- 
-
-        <!-- Blog -->
-        <section class="blog-area pt-100 pb-70" id="5">
-            <div class="container">
-                <div class="section-title">
-                    <h2>المدونة </h2>
+    <!-- ==================== 8. MEDICAL BLOG SECTION ==================== -->
+    <section id="blog" class="py-20 lg:py-24 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row justify-between items-center mb-14 gap-4 text-center sm:text-right">
+                <div>
+                    <span class="text-emerald-700 font-bold text-sm">التثقيف الصحي</span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-900 mt-1">المدونة الطبية</h2>
                 </div>
-                <div class="row">
-                    <div class="col-sm-6 col-lg-4 wow fadeInUp" data-wow-delay=".3s">
-                        <div class="blog-item">
-                            <div class="blog-top">
-                                <a href="blog-details.html">
-                                    <img src="sss.jpg" alt="Blog">
-                                </a>
+                <p class="text-slate-500 text-sm max-w-md">
+                    مقالات طبية وتوعوية موثوقة حول فوائد الحجامة، شروطها، وأفضل الأوقات لإجرائها.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Article 1 -->
+                <article class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-100 hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="h-40 bg-gradient-to-br from-emerald-800 to-emerald-950 p-6 flex flex-col justify-between relative overflow-hidden">
+                            <span class="inline-block w-fit px-3 py-1 rounded-full bg-white/15 text-gold-300 text-xs font-medium">موسوعة الحجامة</span>
+                            <h3 class="font-heading font-bold text-lg text-white leading-snug relative z-10">
+                                ما هي الحجامة؟ فوائدها وأضرارها
+                            </h3>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 text-xs text-slate-400 mb-3">
+                                <svg class="w-4 h-4 text-emerald-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                                <span>03 يناير 2020</span>
                             </div>
-                            <div class="blog-bottom">
-                                <h3>
-                                    <a href="blog-details.html">ما هي الحجامة فوائدها وأضرارها
- </a>
-                                </h3>
-                                <p>الحجامة هي نوع من أنواع الطب التقليدي الذي يستخدم للتخلص من بعض الأمراض المختلفة ويعود تاريخها إلى العصور القديمة.
-والحجامة عبارة عن أكواب معينة ساخنة يتم وضعها على الجلد لسحب الألم وزيادة تدفق الدم إلى أنحاء الجسم.
- وشاع استخدام الحجامة في العديد من الدول العربية والإسلامية كجزء من الطب النبوي حيث أوصى به عدد من أطباء العرب والمسلمون مثل ابن سينا، والزهراوي، وأبو بكر الرازي، ومن بعدها لاقت
- ....
-</p>
-                               <ul>
-                                    <li>
-                                        <a href="blog-details.html">
-                                            اقرأ المزيد
-                                            <i class="icofont-long-arrow-right"></i>
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <i class="icofont-calendar"></i>
-                                        Jan 03, 2020
-                                    </li>
-                                </ul>
-                            </div>
+                            <p class="text-slate-600 text-sm leading-relaxed line-clamp-4">
+                                الحجامة هي نوع من أنواع الطب التقليدي والنبوي العريق الذي يُستخدم للتخلص من الآلام وتنشيط تدفق الدم، وقد أوصى بها كبار أطباء العرب والمسلمين مثل ابن سينا والزهراوي وأبو بكر الرازي...
+                            </p>
                         </div>
                     </div>
-                    <div class="col-sm-6 col-lg-4 wow fadeInUp" data-wow-delay=".5s">
-                        <div class="blog-item">
-                            <div class="blog-top">
-                                <a href="blog-details.html">
-                                    <img src="j.jpg" alt="Blog">
-                                </a>
-                            </div>
-                            <div class="blog-bottom">
-                                <h3>
-                                    <a href="blog_details2.html">فوا ئد الحجامة   
-</a>
-                                </h3>
-                                <p>
-                                    
-                                   يخضع العديد من الأشخاص للعلاج البديل بالحجامة نظرًا لفوائدها العديدة، ولطالما استخدمت الحجامة لعلاج العديد من المشاكل الصحية المتنوعة، وللحجامة فوائد عامة وملموسة في علاج كثير من الأمراض في الماضي والحاضر ، فماهي فوائد الحجامة؟
+                    <div class="px-6 pb-6">
+                        <button onclick="openArticleModal(0)" class="text-emerald-800 hover:text-emerald-600 font-heading font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer">
+                            <span>اقرأ المقال كاملاً</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                        </button>
+                    </div>
+                </article>
 
-ماهي أهم فوائد التداوي بالحجامة؟
-
--تساعد الحجامة على تنشيط الدورة الدموية في مناطق الألم.
--سحب الشوائب والسموم التي توجد بالدم إلى سطح الجلد.
--الحجامة تساعد على استرخاء الأنسجة وتحسين 
-........<br> </p>
-                               <ul>
-                                    <li>
-                                        <a href="blog_details2.html">
-                                           اقرأ المزيد
-                                            <i class="icofont-long-arrow-right"></i>
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <i class="icofont-calendar"></i>
-                                        Jan 03, 2020
-                                    </li>
-                                </ul>
+                <!-- Article 2 -->
+                <article class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-100 hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="h-40 bg-gradient-to-br from-teal-800 to-emerald-950 p-6 flex flex-col justify-between relative overflow-hidden">
+                            <span class="inline-block w-fit px-3 py-1 rounded-full bg-white/15 text-gold-300 text-xs font-medium">الصحة والوقاية</span>
+                            <h3 class="font-heading font-bold text-lg text-white leading-snug relative z-10">
+                                أهم فوائد التداوي بالحجامة
+                            </h3>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 text-xs text-slate-400 mb-3">
+                                <svg class="w-4 h-4 text-emerald-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                                <span>03 يناير 2020</span>
                             </div>
+                            <p class="text-slate-600 text-sm leading-relaxed line-clamp-4">
+                                يخضع العديد من الأشخاص للعلاج بالحجامة نظراً لفوائدها الملموسة في تنشيط الدورة الدموية في مناطق الألم، وسحب الشوائب والسموم، والمساعدة على استرخاء الأنسجة والعضلات...
+                            </p>
                         </div>
                     </div>
-                    <div class="col-sm-6 offset-sm-3 offset-lg-0 col-lg-4 wow fadeInUp" data-wow-delay=".7s">
-                        <div class="blog-item">
-                            <div class="blog-top">
-                                <a href="blog_details3.html">
-                                    <img src="sss.jpg" alt="Blog">
-                                </a>
-                            </div>
-                            <div class="blog-bottom">
-                                <h3>
-                                    <a href="blog_details3.html">أوقات الحجامة   
+                    <div class="px-6 pb-6">
+                        <button onclick="openArticleModal(1)" class="text-emerald-800 hover:text-emerald-600 font-heading font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer">
+                            <span>اقرأ المقال كاملاً</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                        </button>
+                    </div>
+                </article>
 
-</a>
-                                </h3>
-                                <p>
-                                  تعتبر الحجامة نوعا من أنواع العلاج في الطب البديل من أجل التداوي، وهي طريقة قديمة تم استخدامها لعلاج العديد من الأمراض، لجهل الناس بأسباب تلك الأمراض، وأيضًا أخذت تلك الطريقة العلاجية شهرة واسعة، بسبب ندرة الوسائل العلاجية وقتها وفعالية تلك الطريقة، إذاً ماهو أفضل وقت للعلاج بالحجامة؟
-لحجامة لها نوعان رئيسيان (جافة ورطبة) ، ولكل منهما إجراء خاص، فيمكن إجراء الحجامة الجافة في أي وقت، أما بالنسبة للحجامة الرطبة فإذا كانت وقائية وغير طارئة فيفضل إجراؤها في اليوم ا
-.........
-                        <br>            
-                                    
-                                    
+                <!-- Article 3 -->
+                <article class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-100 hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="h-40 bg-gradient-to-br from-emerald-900 to-slate-900 p-6 flex flex-col justify-between relative overflow-hidden">
+                            <span class="inline-block w-fit px-3 py-1 rounded-full bg-white/15 text-gold-300 text-xs font-medium">إرشادات طبية</span>
+                            <h3 class="font-heading font-bold text-lg text-white leading-snug relative z-10">
+                                الأوقات المفضلة لإجراء الحجامة
+                            </h3>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 text-xs text-slate-400 mb-3">
+                                <svg class="w-4 h-4 text-emerald-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                                <span>03 يناير 2020</span>
+                            </div>
+                            <p class="text-slate-600 text-sm leading-relaxed line-clamp-4">
+                                ما هو أفضل وقت للعلاج بالحجامة؟ يمكن إجراء الحجامة الجافة في أي وقت، أما الحجامة الرطبة الوقائية غير الطارئة فيُفضل إجراؤها في الأيام الفردية من الشهر الهجري (17، 19، 21)...
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="openArticleModal(2)" class="text-emerald-800 hover:text-emerald-600 font-heading font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer">
+                            <span>اقرأ المقال كاملاً</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Article 4 -->
+                <article class="bg-slate-50 rounded-3xl overflow-hidden border border-slate-100 hover:shadow-lg transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="h-40 bg-gradient-to-br from-emerald-800 to-teal-950 p-6 flex flex-col justify-between relative overflow-hidden">
+                            <span class="inline-block w-fit px-3 py-1 rounded-full bg-white/15 text-gold-300 text-xs font-medium">السلامة والعناية</span>
+                            <h3 class="font-heading font-bold text-lg text-white leading-snug relative z-10">
+                                شروط وتعليمات ما قبل وبعد الحجامة
+                            </h3>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 text-xs text-slate-400 mb-3">
+                                <svg class="w-4 h-4 text-emerald-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                                <span>03 يناير 2020</span>
+                            </div>
+                            <p class="text-slate-600 text-sm leading-relaxed line-clamp-4">
+                                قبل استخدام العلاج بالحجامة، من المهم التعرف على الشروط والتعليمات التي يجب الالتزام بها قبل وبعد الجلسة للرجال والنساء معاً، مثل الصيام قبل الجلسة وتجنب منتجات الألبان واللحوم الحمراء...
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6">
+                        <button onclick="openArticleModal(3)" class="text-emerald-800 hover:text-emerald-600 font-heading font-bold text-sm inline-flex items-center gap-1.5 cursor-pointer">
+                            <span>اقرأ المقال كاملاً</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 9. CONSULTATION & FOOTER SECTION ==================== -->
+    <footer id="contact" class="bg-emerald-950 text-emerald-100 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16 border-b border-emerald-900">
+                
+                <!-- Brand & Contact Details -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-900 border border-gold-500/40 flex items-center justify-center text-gold-400">
+                            <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+                                <path d="M16 4C9.37258 4 4 9.37258 4 16C4 22.6274 9.37258 28 16 28C19.5 28 22.6 26.5 24.8 24.1C20.5 25.2 15.6 23.4 13.2 19.3C10.8 15.2 11.7 10 15.2 6.8C16.3 5.8 17.6 5.1 19 4.6C18 4.2 17 4 16 4Z" fill="currentColor"/>
+                                <path d="M21 10C21 10 26 11 26 16C26 20 22.5 21 22.5 21C22.5 21 20 17.5 20.5 14C20.8 12 21 10 21 10Z" fill="#34d399"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-heading font-extrabold text-xl text-white">مركز الركن العربي للحجامة</h3>
+                            <p class="text-xs text-gold-400">أول مركز مرخص من المركز الوطني للطب البديل والتكميلي</p>
+                        </div>
+                    </div>
+
+                    <p class="text-emerald-200/80 text-sm leading-relaxed">
+                        نسعد بخدمتكم والإجابة على جميع استفساراتكم الطبية وتقديم الاستشارات المتخصصة على أيدي نخبة من الأطباء والممارسين المعتمدين.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <!-- Phones -->
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-900/80 text-gold-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                            </div>
+                            <div>
+                                <span class="block text-xs text-emerald-300 mb-1">أرقام التواصل والحجز:</span>
+                                <div class="flex flex-wrap gap-3 font-semibold text-white text-sm" dir="ltr">
+                                    <a href="tel:0542018444" class="hover:text-gold-400 transition-colors">0542018444</a>
+                                    <span class="text-emerald-700">|</span>
+                                    <a href="tel:0114361772" class="hover:text-gold-400 transition-colors">0114361772</a>
+                                    <span class="text-emerald-700">|</span>
+                                    <a href="tel:0114361779" class="hover:text-gold-400 transition-colors">0114361779</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-900/80 text-gold-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                            </div>
+                            <div>
+                                <span class="block text-xs text-emerald-300 mb-1">العنوان:</span>
+                                <p class="text-sm text-white font-medium leading-relaxed">
+                                    المملكة العربية السعودية - الرياض<br>
+                                    الطريق الدائري الغربي الفرعي، العريجاء الغربية
                                 </p>
-                               <ul>
-                                    <li>
-                                        <a href="blog_details3.html">
-                                            اقرأ المزيد
-                                            <i class="icofont-long-arrow-right"></i>
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <i class="icofont-calendar"></i>
-                                        Jan 03, 2020
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 offset-sm-3 offset-lg-0 col-lg-4 wow fadeInUp" data-wow-delay=".7s">
-                        <div class="blog-item">
-                            <div class="blog-top">
-                                <a href="blog_details4.html">
-                                    <img src="sss.jpg" alt="Blog">
-                                </a>
-                            </div>
-                            <div class="blog-bottom">
-                                <h3>
-                                    <a href="blog_details4.html">شروط الحجامة     
-
-</a>
-                                </h3>
-                                <p>الحجامة من العلاجات المستخدمة في الطب البديل منذ القدم، ويعتمد مبدأ عملها على استخدام أكواب خاصة ووضعها على الجلد لبضعة دقائق بحيث يتم من خلال هذه الأكواب امتصاص وتجمع الدم في المنطقة، فإذا كنت تفكّر في إجرائها ،فمن المهم أن تتعرف على شروطها.
-
--ماهي شروط العلاج بالحجامة ، وماذا يجب على المحتجم فعله أو تركه قبل وبعد الحجامة؟
-
-قبل استخدام العلاج بالحجامة، يجب  التعرف على الشروط والتعليمات التي يجب الالتزام بها، قبل وبعد البدء في إجراءات العلاج، والتي تنطبق على الرجال والنساء معًا، وهي :
-
-قبمنتجات الألبان واللحوم الحمراء قبل العلاج بـ 
-
-.........
-                        <br>            
-                                    
-                                    
-                                </p>
-                               <ul>
-                                    <li>
-                                        <a href="blog_details4.html">
-                                            اقرأ المزيد
-                                            <i class="icofont-long-arrow-right"></i>
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <i class="icofont-calendar"></i>
-                                        Jan 03, 2020
-                                    </li>
-                                </ul>
                             </div>
                         </div>
                     </div>
                 </div>
+
+                <!-- Quick Links -->
+                <div class="lg:col-span-3 space-y-5">
+                    <h4 class="font-heading font-bold text-lg text-white">روابط سريعة</h4>
+                    <ul class="space-y-3 text-sm text-emerald-200">
+                        <li><a href="#home" class="hover:text-gold-400 transition-colors flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>الرئيسية</a></li>
+                        <li><a href="#about" class="hover:text-gold-400 transition-colors flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>من نحن</a></li>
+                        <li><a href="#vision" class="hover:text-gold-400 transition-colors flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>الرؤية والرسالة</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>خدماتنا الطبية</a></li>
+                        <li><a href="#blog" class="hover:text-gold-400 transition-colors flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>المدونة الطبية</a></li>
+                        <li><button onclick="openBookingModal()" class="hover:text-gold-400 transition-colors flex items-center gap-2 cursor-pointer"><span class="w-1.5 h-1.5 rounded-full bg-gold-400"></span>حجز موعد جديد</button></li>
+                    </ul>
+                </div>
+
+                <!-- Free Consultation Form -->
+                <div class="lg:col-span-4">
+                    <div class="bg-emerald-900/50 border border-emerald-800 rounded-3xl p-6 sm:p-7">
+                        <h4 class="font-heading font-bold text-xl text-white mb-1">استشارة مجانية</h4>
+                        <p class="text-xs text-emerald-200/80 mb-5">اترك بياناتك وسيتواصل معك فريقنا الطبي للإجابة على استفسارك.</p>
+                        
+                        <form id="consultation-form" class="space-y-3.5">
+                            <div>
+                                <input type="text" id="consult-name" required placeholder="الاسم الكامل" class="w-full px-4 py-3 rounded-xl bg-emerald-950/80 border border-emerald-800 text-white placeholder-emerald-400/60 text-sm focus:outline-none focus:border-gold-400 transition-colors">
+                            </div>
+                            <div>
+                                <input type="tel" id="consult-phone" required placeholder="رقم الجوال (مثال: 05XXXXXXXX)" class="w-full px-4 py-3 rounded-xl bg-emerald-950/80 border border-emerald-800 text-white placeholder-emerald-400/60 text-sm focus:outline-none focus:border-gold-400 transition-colors text-right">
+                            </div>
+                            <div>
+                                <textarea id="consult-message" rows="3" required placeholder="اكتب استفسارك أو حالتك الصحية باختصار..." class="w-full px-4 py-3 rounded-xl bg-emerald-950/80 border border-emerald-800 text-white placeholder-emerald-400/60 text-sm focus:outline-none focus:border-gold-400 transition-colors"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-gold-500 hover:bg-gold-400 text-emerald-950 font-heading font-bold text-sm transition-all shadow-md cursor-pointer">
+                                إرسال الاستشارة
+                            </button>
+                        </form>
+
+                        <!-- Consultation Confirmation Message -->
+                        <div id="consult-feedback" class="hidden mt-4 p-3.5 rounded-xl bg-emerald-800/90 border border-emerald-600 text-emerald-100 text-xs leading-relaxed">
+                            تم استلام طلب الاستشارة بنجاح! سيتواصل معك المختص في مركز الركن العربي في أقرب وقت.
+                        </div>
+                    </div>
+                </div>
             </div>
-        </section>
-        <!-- End Blog -->
 
-     
-        <footer class="pb-70">
+            <!-- Copyright -->
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-emerald-300/70">
+                <p>© <span id="current-year"></span> مركز الركن العربي للحجامة. جميع الحقوق محفوظة.</p>
+                <p>مرخص من المركز الوطني للطب البديل والتكميلي - المملكة العربية السعودية</p>
+            </div>
+        </div>
+    </footer>
 
-        
+    <!-- ==================== FLOATING WHATSAPP DIRECT BUTTON ==================== -->
+    <a href="https://wa.me/966542018444?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D9%83%D9%8A%D9%81%20%D9%8A%D9%85%D9%83%D9%86%D9%86%D8%A7%20%D8%A7%D9%84%D8%AD%D8%AC%D8%B2%20%D8%A3%D9%88%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D9%81%D9%8A%20%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%B1%D9%83%D9%86%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%84%D9%84%D8%AD%D8%AC%D8%A7%D9%85%D8%A9%D8%9F" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب" class="fixed bottom-6 left-6 z-40 flex items-center gap-2.5 bg-green-600 hover:bg-green-500 text-white px-4 py-3.5 rounded-full shadow-2xl hover:scale-105 transition-all group">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.991L2 22l5.184-1.359a9.927 9.927 0 004.847 1.262h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.167-2.92-7.05A9.904 9.904 0 0012.031 2zm5.822 14.288c-.246.693-1.428 1.326-1.976 1.408-.506.076-1.146.108-1.849-.115-.427-.136-.974-.318-1.675-.621-2.948-1.272-4.873-4.24-5.02-4.436-.147-.196-1.198-1.594-1.198-3.041 0-1.447.758-2.159 1.027-2.453.269-.294.587-.368.783-.368.196 0 .392.002.563.01.181.009.423-.069.662.505.245.588.832 2.033.905 2.18.074.147.123.319.025.515-.098.196-.147.319-.294.49-.147.172-.309.383-.441.515-.147.147-.3.306-.129.6.172.294.762 1.257 1.636 2.036 1.124 1.002 2.072 1.313 2.366 1.46.294.147.466.123.638-.074.172-.196.736-.858.932-1.152.196-.294.392-.245.662-.147.269.098 1.716.809 2.01.956.294.147.49.221.563.343.074.123.074.711-.172 1.404z"/>
+        </svg>
+        <span class="font-heading font-bold text-sm hidden sm:inline">راسلنا واتساب</span>
+    </a>
 
-            <div class="container">
-                <div class="row">
-                    <div class="col-sm-6 col-lg-4">
-                        <div class="footer-item">
-                            <div class="footer-contact">
-                                <h3>تواصل معنا</h3>
-                                <ul>
-                                    
-                                    <li>
-                                        <i class="icofont-stock-mobile"></i>
-                                        <a href="tel:0542018444">0542018444</a>
-                                        <a href="tel:0114361772">0114361772</a>
-                                         <a href="tel:0114361779">0114361779</a>
-                                    </li>
-                                     <li>
-                                        <i class="icofont-location-pin"></i>
-                                    المملكة العربية السعودية  _ الرياض <br> الطريق الدائري الغربي الفرعي، العريجاء الغربية،
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
+    <!-- ==================== MODAL 1: APPOINTMENT BOOKING ==================== -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-100 relative animate-fadeIn">
+            <button onclick="closeBookingModal()" aria-label="إغلاق" class="absolute top-5 left-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition-colors cursor-pointer">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+
+            <div class="mb-6">
+                <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">حجز سريع ومؤكد</span>
+                <h3 class="font-heading font-extrabold text-2xl text-slate-900 mt-2">حجز موعد في المركز</h3>
+                <p class="text-slate-500 text-sm mt-1">اختر القسم ونوع الحجامة وسنقوم بتأكيد موعدك فوراً.</p>
+            </div>
+
+            <form id="booking-form" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1.5">الاسم الكامل</label>
+                    <input type="text" id="book-name" required placeholder="أدخل اسمك الكريم" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-emerald-700 focus:outline-none text-sm">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1.5">رقم الجوال</label>
+                    <input type="tel" id="book-phone" required placeholder="05XXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-emerald-700 focus:outline-none text-sm text-right">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1.5">القسم</label>
+                        <select id="book-gender" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-emerald-700 focus:outline-none text-sm bg-white">
+                            <option value="قسم الرجال">قسم الرجال</option>
+                            <option value="قسم النساء">قسم النساء</option>
+                        </select>
                     </div>
-                    <div class="col-sm-6 col-lg-2">
-                        <div class="footer-item">
-                            <div class="footer-quick">
-                               
-                                <ul>
-                                    <li>
-                                        <a href="#1">من نحن</a>
-                                    </li>
-                                     <li>
-                                        <a href="#3">خدمتنا</a>
-                                    </li>
-                                    <li>
-                                        <a href="#5">المدونة</a>
-                                    </li>
-                                    
-                                   
-                                    <li>
-                                        <a href="contact.html">للاستشارات </a>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1.5">نوع الخدمة</label>
+                        <select id="book-service" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-emerald-700 focus:outline-none text-sm bg-white">
+                            <option value="الحجامة الرطبة">الحجامة الرطبة</option>
+                            <option value="الحجامة الجافة">الحجامة الجافة</option>
+                            <option value="الحجامة المتزحلقة">الحجامة المتزحلقة</option>
+                        </select>
                     </div>
-                    <script type="text/javascript">
-    (function () {
-        var options = {
-            whatsapp: "+966542018444", // WhatsApp number
-            company_logo_url: "logo.png", // URL of company logo (png, jpg, gif)
-            greeting_message: "مرحبا، كيف يمكننا مساعدتك؟ فقط أرسل لنا رسالة الآن للحصول على المساعدة.", // Text of greeting message
-            call_to_action: "رسالنا", // Call to action
-            position: "left", // Position may be 'right' or 'left'
+                </div>
+
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 mb-1.5">التاريخ المفضل</label>
+                    <input type="date" id="book-date" required class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-emerald-700 focus:outline-none text-sm">
+                </div>
+
+                <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-heading font-bold text-base shadow-lg transition-all cursor-pointer">
+                    تأكيد طلب الحجز
+                </button>
+            </form>
+
+            <!-- Booking Confirmation Box -->
+            <div id="booking-success" class="hidden text-center py-6 space-y-4">
+                <div class="w-16 h-16 mx-auto rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center">
+                    <svg class="w-9 h-9" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <h4 class="font-heading font-bold text-xl text-slate-900">تم تسجيل طلب حجزك بنجاح!</h4>
+                <p id="booking-summary-text" class="text-sm text-slate-600 leading-relaxed"></p>
+                <div class="pt-2 flex flex-col sm:flex-row gap-3 justify-center">
+                    <a id="whatsapp-confirm-link" href="#" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-green-600 hover:bg-green-700 text-white font-heading font-bold text-sm transition-colors">
+                        إرسال التأكيد عبر واتساب
+                    </a>
+                    <button onclick="closeBookingModal()" class="px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-heading font-bold text-sm transition-colors cursor-pointer">
+                        إغلاق
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL 2: ARTICLE READER ==================== -->
+    <div id="article-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-6 sm:p-8 shadow-2xl border border-slate-100 relative">
+            <button onclick="closeArticleModal()" aria-label="إغلاق المقال" class="sticky top-0 float-left w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition-colors cursor-pointer">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+
+            <span id="article-tag" class="inline-block text-xs font-bold text-emerald-800 bg-emerald-50 px-3 py-1 rounded-full mb-3"></span>
+            <h3 id="article-title" class="font-heading font-extrabold text-2xl sm:text-3xl text-slate-900 leading-snug mb-2"></h3>
+            <p class="text-xs text-slate-400 mb-6">نُشر بواسطة: الفريق الطبي لمركز الركن العربي • 03 يناير 2020</p>
+            
+            <div id="article-body" class="space-y-4 text-slate-700 text-sm sm:text-base leading-relaxed"></div>
+
+            <div class="mt-8 pt-6 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
+                <span class="text-xs text-slate-500">هل ترغب باستشارة طبية حول حالتك؟</span>
+                <button onclick="closeArticleModal(); openBookingModal();" class="px-5 py-2.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-heading font-bold text-sm transition-colors cursor-pointer">
+                    احجز جلستك الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Animated Counter on Scroll
+        const counters = document.querySelectorAll('.counter');
+        let countersStarted = false;
+        const startCounters = () => {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const duration = 1600;
+                const stepTime = 20;
+                const steps = duration / stepTime;
+                const increment = target / steps;
+                let current = 0;
+
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        counter.textContent = target.toLocaleString('en-US');
+                        clearInterval(timer);
+                    } else {
+                        counter.textContent = Math.floor(current).toLocaleString('en-US');
+                    }
+                }, stepTime);
+            });
         };
-        var proto = document.location.protocol, host = "whatshelp.io", url = proto + "//static." + host;
-        var s = document.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = url + '/widget-send-button/js/init.js';
-        s.onload = function () { WhWidgetSendButton.init(host, proto, options); };
-        var x = document.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x);
-    })();
-</script>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="footer-item">
-                            <div class="footer-feedback">
-                                <h3>استشارة مجانية </h3>
-                                <form>
-                                    <div class="form-group">
-                                        <input type="text" class="form-control" placeholder="الاسم">
-                                    </div>
-                                    <div class="form-group">
-                                        <input type="text" class="form-control" placeholder="الجوال">
-                                    </div>
-                                    <div class="form-group">
-                                        <textarea class="form-control" id="your_message" rows="5" placeholder="الرسالة"></textarea>
-                                    </div>
-                                    <div class="text-left">
-                                        <button type="submit" class="btn feedback-btn">ارسال</button>
-                                    </div>
-                                </form>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </footer>
-        <!-- End Footer -->
 
-        <!-- Copyright -->
-        <div class="copyright-area">
-            <div class="container">
-                <div class="copyright-item">
-                    <p>جميع الحقوق محفوظة لدى الركن العربي <a href="index.html" target="_blank"></a></p>
-                </div>
-            </div>
-        </div>
-        <!-- End Copyright -->
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !countersStarted) {
+                    countersStarted = true;
+                    startCounters();
+                }
+            });
+        }, { threshold: 0.3 });
 
+        if (counters.length > 0) {
+            observer.observe(counters[0].parentElement.parentElement);
+        }
 
-        <!-- Essential JS -->
-        <script src="jquery.min.js"></script>
-        <script src="popper.min.js"></script>
-        <script src="assets/js/bootstrap.min.js"></script>
-        <!-- Owl Carousel JS -->
-        <script src="assets/js/owl.carousel.min.js"></script>
-        <!-- Meanmenu JS -->
-        <script src="assets/js/jquery.meanmenu.js"></script>
-        <!-- Slider Slider JS -->
-        <script src="assets/js/slick.min.js"></script>
-        <!-- Magnific Popup -->
-        <script src="assets/js/jquery.magnific-popup.min.js"></script>
-        <!-- Wow JS -->
-        <script src="assets/js/wow.min.js"></script>
-        <!-- Form Ajaxchimp JS -->
-		<script src="assets/js/jquery.ajaxchimp.min.js"></script>
-		<!-- Form Validator JS -->
-		<script src="assets/js/form-validator.min.js"></script>
-		<!-- Contact JS -->
-		<script src="assets/js/contact-form-script.js"></script>
-        <!-- Odometer JS -->
-        <script src="assets/js/odometer.min.js"></script>
-        <script src="assets/js/jquery.appear.min.js"></script>
-        <!-- Custom JS -->
-        <script src="assets/js/custom.js"></script>
+        // Booking Modal Controls
+        const bookingModal = document.getElementById('booking-modal');
+        const bookingForm = document.getElementById('booking-form');
+        const bookingSuccess = document.getElementById('booking-success');
+        const bookServiceSelect = document.getElementById('book-service');
+        const bookDateInput = document.getElementById('book-date');
 
-    </body>
+        // Set min date to today
+        bookDateInput.min = new Date().toISOString().split('T')[0];
+
+        function openBookingModal(selectedService = null) {
+            if (selectedService) {
+                bookServiceSelect.value = selectedService;
+            }
+            bookingForm.classList.remove('hidden');
+            bookingSuccess.classList.add('hidden');
+            bookingModal.classList.remove('hidden');
+            bookingModal.classList.add('flex');
+        }
+
+        function closeBookingModal() {
+            bookingModal.classList.add('hidden');
+            bookingModal.classList.remove('flex');
+        }
+
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('book-name').value.trim();
+            const phone = document.getElementById('book-phone').value.trim();
+            const gender = document.getElementById('book-gender').value;
+            const service = bookServiceSelect.value;
+            const date = bookDateInput.value;
+
+            bookingForm.classList.add('hidden');
+            bookingSuccess.classList.remove('hidden');
+
+            document.getElementById('booking-summary-text').textContent = 
+                `شكراً لك ${name}، تم تسجيل طلبك لحجز (${service} - ${gender}) بتاريخ ${date}. سيتواصل معك فريقنا على الرقم ${phone} لتأكيد الموعد.`;
+
+            const waMessage = encodeURIComponent(
+                `مرحباً مركز الركن العربي، أرغب بتأكيد حجز موعد:\nالاسم: ${name}\nالجوال: ${phone}\nالقسم: ${gender}\nالخدمة: ${service}\nالتاريخ: ${date}`
+            );
+            document.getElementById('whatsapp-confirm-link').href = `https://wa.me/966542018444?text=${waMessage}`;
+        });
+
+        // Consultation Form Submission
+        const consultForm = document.getElementById('consultation-form');
+        const consultFeedback = document.getElementById('consult-feedback');
+        consultForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            consultFeedback.classList.remove('hidden');
+            consultForm.reset();
+        });
+
+        // Medical Blog Articles Data & Modal
+        const articlesData = [
+            {
+                tag: 'موسوعة الحجامة',
+                title: 'ما هي الحجامة؟ فوائدها وأضرارها',
+                paragraphs: [
+                    'الحجامة هي نوع من أنواع الطب التقليدي والنبوي العريق الذي يُستخدم للتخلص من الآلام وتنشيط وظائف الجسم، ويعود تاريخها إلى آلاف السنين.',
+                    'تعتمد الحجامة على وضع أكواب طبية مخصصة على مواضع محددة من الجلد لتوليد ضغط سلبي يسحب الدم الراكد والشوائب ويزيد من تدفق الدم النقي إلى الأنسجة.',
+                    'شاع استخدام الحجامة في العالم العربي والإسلامي كجزء أصيل من الطب النبوي، وقد أوصى بها وبحث في فوائدها كبار أطباء العرب والمسلمين مثل ابن سينا، والزهراوي، وأبو بكر الرازي.',
+                    'وتُعد الحجامة آمنة تماماً عند إجرائها في مراكز طبية مرخصة مثل مركز الركن العربي، حيث تُستخدم أدوات معقمة ذات استخدام واحد وتحت إشراف مختصين لتجنب أي مضاعفات.'
+                ]
+            },
+            {
+                tag: 'الصحة والوقاية',
+                title: 'أهم فوائد التداوي بالحجامة',
+                paragraphs: [
+                    'يخضع العديد من الأشخاص للعلاج التكميلي بالحجامة نظراً لفوائدها الصحية والوقائية المثبتة في التخفيف من العديد من المشاكل الجسدية.',
+                    '1. تنشيط الدورة الدموية: تساعد الحجامة على تحفيز تدفق الدم المحمل بالأكسجين والمغذيات إلى مناطق الألم والتيبس العضلي.',
+                    '2. تنقية الجسم من الشوائب: تعمل على سحب الأخلاط والرواسب الدموية المتجمعة تحت سطح الجلد وتحفيز الجهاز اللمفاوي.',
+                    '3. استرخاء العضلات وتخفيف الصداع: تساهم بفعالية في تخفيف آلام الرقبة والظهر والصداع النصفي والإجهاد المزمن.'
+                ]
+            },
+            {
+                tag: 'إرشادات طبية',
+                title: 'الأوقات المفضلة لإجراء الحجامة',
+                paragraphs: [
+                    'تُعد الحجامة من أبرز وسائل العلاج في الطب البديل والتكميلي، ولكل نوع من أنواعها توقيته المناسب حسب حالة المراجع.',
+                    'يمكن إجراء الحجامة الجافة والحجامة المتزحلقة في أي وقت من أيام الشهر أو السنة بهدف الاسترخاء وتنشيط العضلات.',
+                    'أما بالنسبة للحجامة الرطبة، فإذا كانت علاجية لحالة طارئة فتُجرى في أي وقت يحدده الطبيب المختص، بينما إذا كانت وقائية عامة فيُستحب إجراؤها في الأيام الفردية من الشهر الهجري (17، 19، 21) اتباعاً للسنة النبوية الشريفة.'
+                ]
+            },
+            {
+                tag: 'السلامة والعناية',
+                title: 'شروط وتعليمات ما قبل وبعد الحجامة',
+                paragraphs: [
+                    'لتحقيق أقصى استفادة علاجية وضمان سلامة المحتجم، هناك مجموعة من التعليمات الطبية التي يُنصح بالالتزام بها قبل وبعد الجلسة للرجال والنساء:',
+                    '• قبل الحجامة: يُفضل الصيام عن الطعام لمدة ساعتين إلى ثلاث ساعات قبل الجلسة، وتجنب المجهود البدني الشاق، وإبلاغ المختص بأي أدوية سيولة أو أمراض مزمنة.',
+                    '• بعد الحجامة: يُنصح بتجنب تناول منتجات الألبان واللحوم الحمراء والمشروبات الغازية لمدة 24 ساعة، وتناول وجبة خفيفة سهلة الهضم.',
+                    '• الراحة والنظافة: تجنب التعرض لتيارات الهواء الباردة مباشرة، والحفاظ على نظافة موضع الحجامة وعدم فركه بقوة خلال اليوم الأول.'
+                ]
+            }
+        ];
+
+        const articleModal = document.getElementById('article-modal');
+        function openArticleModal(index) {
+            const article = articlesData[index];
+            document.getElementById('article-tag').textContent = article.tag;
+            document.getElementById('article-title').textContent = article.title;
+            const bodyContainer = document.getElementById('article-body');
+            bodyContainer.innerHTML = article.paragraphs.map(p => `<p>${p}</p>`).join('');
+            
+            articleModal.classList.remove('hidden');
+            articleModal.classList.add('flex');
+        }
+
+        function closeArticleModal() {
+            articleModal.classList.add('hidden');
+            articleModal.classList.remove('flex');
+        }
+
+        // Close modals when clicking backdrop
+        window.addEventListener('click', (e) => {
+            if (e.target === bookingModal) closeBookingModal();
+            if (e.target === articleModal) closeArticleModal();
+        });
+    </script>
+</body>
 </html>
